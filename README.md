@@ -79,5 +79,5 @@ TotalProfit = SUM([Profit])
 This project demonstrates the use of Power BI for data cleaning, data transformation, visualization and analysis. The combination of Power Query and DAX helped transform raw sales data into meaningful business insights that support data-driven decision-making.
 
 ## Project Files
-- `Codeathon assignment.pbix` – Power BI report containing the visualizations and DAX calculations.
+- `Codeathon_assignment.pbix` – Power BI report containing the visualizations and DAX calculations.
 - `SalesData_1000Rows_WithIssues_copy.csv` – Original dataset.
